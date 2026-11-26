@@ -1,0 +1,1 @@
+DA Exercises Studio V0.7 : nettoyage des lignes incrustées dans les 12 visuels du bas du corps ; suppression des bandes dues au mode contain dans les fiches ; raccord sombre sans bords blancs. Ouvrir index.html.
